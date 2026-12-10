@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":40.53,"west":35.74,"north":40.54,"east":35.75},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/2700436659",40.53603,35.74292,"Ovasaray","public_transport/station"],["way/1555145264",40.53608,35.74293,"","public_transport/platform"]]}

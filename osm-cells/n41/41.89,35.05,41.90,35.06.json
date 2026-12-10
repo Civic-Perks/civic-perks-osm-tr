@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":41.89,"west":35.05,"north":41.9,"east":35.06},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/5346646824",41.89409,35.05381,"","amenity/water_point"],["way/99869061",41.89957,35.05704,"","amenity/place_of_worship"]]}

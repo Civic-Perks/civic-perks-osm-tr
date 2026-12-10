@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":40.87,"west":27.21,"north":40.88,"east":27.22},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/9888796395",40.87379,27.2169,"","amenity/drinking_water"],["way/723016965",40.87651,27.21344,"Ahmetçe Mezarlığı","landuse/cemetery"]]}

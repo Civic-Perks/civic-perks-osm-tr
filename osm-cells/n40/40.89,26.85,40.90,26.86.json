@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":40.89,"west":26.85,"north":40.9,"east":26.86},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/9083009315",40.89245,26.85178,"","amenity/drinking_water"],["way/982030319",40.89735,26.85453,"Kömür Ocağı","landuse/quarry"]]}

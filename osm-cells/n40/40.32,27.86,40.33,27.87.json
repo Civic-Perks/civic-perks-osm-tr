@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":40.32,"west":27.86,"north":40.33,"east":27.87},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/11597483844",40.32746,27.86932,"Shell","amenity/fuel"],["node/12729693484",40.32762,27.86954,"Shell Edincik","amenity/charging_station"]]}

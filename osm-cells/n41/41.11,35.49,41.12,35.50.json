@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":41.11,"west":35.49,"north":41.12,"east":35.5},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/4818077878",41.11438,35.49668,"","amenity/fuel"],["way/1158170712",41.11726,35.49159,"Vezirköprü Devlet Hastanesi","amenity/hospital"]]}

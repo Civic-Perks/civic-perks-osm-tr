@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":41.25,"west":28.7,"north":41.26,"east":28.71},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/12178023268",41.25746,28.703,"","amenity/compressed_air"],["way/1326208723",41.25752,28.70255,"SOCAR","amenity/fuel"]]}

@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":38.41,"west":34.35,"north":38.42,"east":34.36},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/13286665262",38.41036,34.35669,"","amenity/car_wash"],["way/1448127917",38.41059,34.35691,"S Oil","amenity/fuel"]]}

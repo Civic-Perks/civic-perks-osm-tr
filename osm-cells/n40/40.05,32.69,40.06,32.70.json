@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":40.05,"west":32.69,"north":40.06,"east":32.7},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/372667633",40.05119,32.69978,"","amenity/place_of_worship"],["node/13749453432",40.05135,32.6993,"Karacakaya Cami","highway/bus_stop"]]}

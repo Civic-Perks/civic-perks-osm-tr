@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":41.23,"west":43.2,"north":41.24,"east":43.21},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/12948827532",41.23558,43.20737,"Border Police","amenity/police"],["way/1409126501",41.23587,43.20734,"","amenity/parking"]]}

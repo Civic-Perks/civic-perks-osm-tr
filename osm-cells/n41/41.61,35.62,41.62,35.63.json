@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":41.61,"west":35.62,"north":41.62,"east":35.63},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/8005890230",41.61471,35.6295,"","amenity/fuel"],["node/10826924705",41.61476,35.62927,"Togg Trugo","amenity/charging_station"]]}

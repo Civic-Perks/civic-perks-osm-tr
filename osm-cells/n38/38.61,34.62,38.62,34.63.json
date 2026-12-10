@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":38.61,"west":34.62,"north":38.62,"east":34.63},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/9773381769",38.61711,34.62682,"","amenity/drinking_water"],["way/1442260044",38.61732,34.62685,"Moil","amenity/fuel"]]}

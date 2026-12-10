@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":37.35,"west":37.14,"north":37.36,"east":37.15},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/2798238547",37.35524,37.14291,"","amenity/fuel"],["way/796272519",37.35893,37.14826,"Güneş Enerji Santrali","power/generator"]]}
